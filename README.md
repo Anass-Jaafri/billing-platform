@@ -1,4 +1,4 @@
-# Billing & Payment Orchestration Platform
+# Event-Driven Billing & Payment Platform
 
 An event-driven billing backend built with Spring Boot. It creates charges, receives payment results from a (simulated) payment provider through webhooks, and fans each confirmed or failed payment out to independent workers that issue invoices, send receipts and keep an audit trail.
 
